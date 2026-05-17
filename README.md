@@ -68,3 +68,12 @@ Durante as aulas e atividades práticas, aprendi:
 Este desafio ajudou a reforçar os conceitos de automação de workflows utilizando AWS Step Functions.
 
 Além disso, foi possível compreender melhor a integração entre serviços da AWS, como Lambda e Amazon S3, permitindo visualizar na prática como funcionam processos automatizados em ambientes cloud.
+
+---
+
+## Créditos
+
+Projeto desenvolvido durante o bootcamp [GFT](https://www.gft.com/br/pt) - Fundamentos de Cloud com AWS, realizado pela [DIO](https://dio.me).
+
+Conteúdo e laboratório apresentados por [Alexsandro Lechner](https://linkedin.com/in/alexsandrolechner)  
+GitHub: [@alexsandrolechner](https://github.com/alexsandrolechner)
