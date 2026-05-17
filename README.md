@@ -41,25 +41,25 @@ Durante as aulas e atividades práticas, aprendi:
 
 ### Workflow Visual no AWS Step Functions
 
-[Workflow](images/workflow-step-functions.png)
+![Workflow](images/workflow-step-functions.png)
 
 ---
 
 ### Execução do Workflow
 
-[Execution Table](images/execution-table-view.png)
+![Execution](images/execution-table-view.png)
 
 ---
 
 ### Eventos da Execução
 
-[Event View](images/event-view-execution.png)
+![Events](images/event-view-execution.png)
 
 ---
 
 ### Função AWS Lambda Utilizada no Workflow
 
-[Lambda Function](images/lambda-function.png)
+![Lambda](images/lambda-function.png)
 
 ---
 
